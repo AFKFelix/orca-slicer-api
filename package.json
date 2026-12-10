@@ -15,7 +15,7 @@
   "license": "AGPL-3.0-or-later",
   "dependencies": {
     "@types/multer": "^1.4.12",
-    "archiver": "^7.0.1",
+    "archiver": "^8.0.0",
     "cors": "^2.8.5",
     "express": "^5.1.0",
     "multer": "^2.1.1",
@@ -39,7 +39,7 @@
     "tsc-esm-fix": "^3.1.2",
     "tsx": "^4.19.4",
     "typescript": "^5.8.3",
-    "typescript-eslint": "^8.32.0",
+    "typescript-eslint": "^8.75.0",
     "vitest": "^4.0.16"
   },
   "allowScripts": {
